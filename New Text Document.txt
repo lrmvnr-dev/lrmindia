@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+temp/
+*.zip
+*.rar
+*.bak
+*.tmp
