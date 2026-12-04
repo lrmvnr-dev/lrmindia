@@ -310,7 +310,7 @@
       var f = document.getElementById("indexFrame");
       window.addEventListener("message", function (e) {
         var d = e.data;
-        if (d && d.type === "lrm-index-height" && e.source === f.contentWindow) { f.style.height = Math.min(d.height, 6000) + "px"; }
+        if (d && d.type === "lrm-index-height" && e.source === f.contentWindow) { f.style.height = Math.min(d.height, 20000) + "px"; }
       });
     })();
   </script>
